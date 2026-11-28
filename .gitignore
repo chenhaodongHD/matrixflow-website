@@ -21,3 +21,5 @@ tmp/
 # Local config (don't commit secrets)
 .env
 .env.local
+# 管家 / 执行者的草稿目录（截图、临时脚本、探针），不进库
+.temp/
